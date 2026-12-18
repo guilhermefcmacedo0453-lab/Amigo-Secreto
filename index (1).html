@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Amigo Secreto da Família</title>
+<meta name="claude:search" content="Amigo secreto de Natal da família com um link único: cada pessoa escolhe o próprio nome, informa o e-mail e vê quem tirou, sem que os outros vejam. Parecido com amigo oculto ou secret santa online. Tema natalino, funciona no celular.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#0d2620;--pine2:#1d4a3c;--cream:#fff6e5;--ink:#2b1f1a;--red:#c8312b;--red2:#9f2420;--gold:#f2c14e;--line:#e6d6b8;--mist:#cfe3d8;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;
+background:radial-gradient(120% 70% at 50% 0%,var(--pine2),var(--pine) 70%) fixed}
+main{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:18px 16px 48px}
+.lights{height:16px;margin:0 -16px 14px;background:radial-gradient(circle at 10px 8px,#e53935 4px,transparent 5px) 0 0/40px 16px repeat-x,radial-gradient(circle at 20px 8px,#fdd835 4px,transparent 5px) 0 0/40px 16px repeat-x,radial-gradient(circle at 30px 8px,#43a047 4px,transparent 5px) 0 0/40px 16px repeat-x;animation:blink 1.8s ease-in-out infinite alternate}
+@keyframes blink{from{opacity:.55}to{opacity:1}}
+h1{font-family:"Mountains of Christmas",Georgia,serif;font-size:2.5rem;line-height:1.05;margin:6px 0 10px;text-align:center;color:var(--cream);text-shadow:0 2px 0 var(--red2),0 0 24px rgba(242,193,78,.35)}
+p.sub{color:var(--mist);text-align:center;margin:0 0 20px}p.sub b{color:var(--gold)}
+.card{background:var(--cream);color:var(--ink);border-radius:18px;border-top:6px solid var(--gold);padding:20px 18px 18px;margin-bottom:16px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+h2{font-family:"Mountains of Christmas",Georgia,serif;font-size:1.7rem;margin:0 0 10px;color:var(--red)}
+label{display:block;font-size:.9rem;font-weight:800;margin:14px 0 5px}
+select,input{width:100%;padding:13px;font:inherit;font-size:1rem;color:var(--ink);background:#fffdf7;border:2px solid var(--line);border-radius:12px}
+select:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button{font:inherit;font-weight:800;cursor:pointer;width:100%;margin-top:16px;padding:14px 16px;border:0;border-radius:12px;color:#fff;background:linear-gradient(var(--red),var(--red2));box-shadow:0 4px 0 #6d1714;transition:transform .12s,box-shadow .12s}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 #6d1714}
+button.ghost{background:transparent;color:var(--red2);border:2px solid var(--line);box-shadow:none}
+.err{color:var(--red2);font-weight:800;font-size:.9rem;min-height:1.3em;margin-top:8px}
+.mid{text-align:center;margin:8px 0}
+.big{font-family:"Mountains of Christmas",Georgia,serif;font-size:2.4rem;line-height:1.1;text-align:center;color:var(--red);margin:12px 0;padding:22px 12px;border:3px dashed var(--gold);border-radius:16px;background:#fffbf0;overflow-wrap:anywhere;animation:pop .8s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{from{transform:scale(.4) rotate(-6deg);opacity:0}to{transform:none;opacity:1}}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.snow span{position:absolute;top:-30px;color:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.hide{display:none}
+#intro{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden;
+background:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(2px 2px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 60%,#fff,transparent),radial-gradient(2px 2px at 85% 55%,#fff,transparent),radial-gradient(1.5px 1.5px at 10% 80%,#fff,transparent),linear-gradient(#07151a,#0d2620 60%,#1d4a3c);transition:opacity .8s,transform .8s}
+#intro.sai{opacity:0;transform:scale(1.15);pointer-events:none}
+.voo{position:absolute;top:18%;left:0;font-size:3.4rem;white-space:nowrap;animation:voar 4s ease-in-out forwards}
+@keyframes voar{0%{transform:translate(-120%,60px) rotate(-8deg)}50%{transform:translate(45vw,-30px) rotate(0)}100%{transform:translate(125vw,40px) rotate(6deg)}}
+.ho{opacity:0;animation:surgir 1s 3.2s ease-out forwards}
+@keyframes surgir{from{opacity:0;transform:translateY(30px) scale(.8)}to{opacity:1;transform:none}}
+.santa{font-size:6.5rem;line-height:1;animation:balanca 1.4s 3.6s ease-in-out infinite alternate}
+@keyframes balanca{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.ho h2{font-size:3.2rem;color:var(--cream);margin:6px 0;text-shadow:0 3px 0 var(--red2),0 0 30px rgba(242,193,78,.5)}
+.ho p{color:var(--mist);margin:0 auto 6px;max-width:300px}
+@media(prefers-reduced-motion:reduce){.voo{display:none}.ho{animation:none;opacity:1}.santa,.lights,.big{animation:none}}
+</style>
+</head>
+<body>
+<div id="intro" role="dialog" aria-label="Abertura do amigo secreto">
+  <div class="voo" aria-hidden="true">🦌🦌🛷🎅</div>
+  <div class="ho">
+    <div class="santa" aria-hidden="true">🎅</div>
+    <h2>Ho! Ho! Ho!</h2>
+    <p>Chegou a hora do amigo secreto da família</p>
+    <button id="entrar">Descobrir meu amigo secreto 🎁</button>
+  </div>
+</div>
+<main>
+<div class="lights" aria-hidden="true"></div>
+<h1>Amigo Secreto da Família</h1>
+<p class="sub">Escolha o seu nome e descubra quem você tirou. Para ver de novo depois, entre com o mesmo nome e e-mail.<br><b>Valor máximo do presente: R$ 20.</b></p>
+
+<section id="s1" class="card">
+  <h2>Quem é você?</h2>
+  <label for="nome">Seu nome</label>
+  <select id="nome"></select>
+  <label for="email">Seu e-mail</label>
+  <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com">
+  <label for="email2">Confirme o seu e-mail</label>
+  <input id="email2" type="email" inputmode="email" autocomplete="off" placeholder="Digite o e-mail de novo">
+  <div class="err" id="err" role="alert"></div>
+  <button id="go">Continuar</button>
+</section>
+
+<section id="s2" class="card hide">
+  <h2>Confirmação</h2>
+  <p class="mid">Você é <b id="quem"></b>?</p>
+  <p class="mid">E-mail: <b id="quemEmail" style="overflow-wrap:anywhere"></b></p>
+  <p class="mid">Só continue se for você mesmo. É segredo! 🤫</p>
+  <button id="sim">Sim, sou eu</button>
+  <button id="nao" class="ghost">Voltar</button>
+</section>
+
+<section id="s3" class="card hide">
+  <h2>Seu amigo secreto 🎁</h2>
+  <p class="mid">Você tirou:</p>
+  <div class="big" id="tirou"></div>
+  <p class="mid" id="info"></p>
+  
+  <button id="fim" class="ghost">Esconder e sair</button>
+</section>
+</main>
+
+<script>
+(function(){
+  // ---- Configuração ----
+  var NOMES=["Guilherme Fernandes","Rosângela Fernandes","Fábio Macedo","Romilda Cerqueira","Vania Fernandes","Juracy Filho","Iago Cerqueira","Rute Melo","Pietro Cerqueira","Isabella Cerqueira","Davi Cerqueira","Katiely Fernandes","Maurício"];
+  var CASAIS=[]; // ex.: [["Nome A","Nome B"]] (quem não pode tirar um ao outro)
+  var VALOR="R$ 20", DATA="";
+  var SEMENTE="familia-natal-843b9d548b";
+  // ----------------------
+  var $=function(id){return document.getElementById(id)};
+  var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  var atual="", sorteado="";
+
+  function hash(s){var h=1779033703^s.length;for(var i=0;i<s.length;i++){h=Math.imul(h^s.charCodeAt(i),3432918353);h=h<<13|h>>>19}return h>>>0}
+  function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  function casal(a,b){return CASAIS.some(function(c){return c.indexOf(a)>-1&&c.indexOf(b)>-1})}
+  function sorteio(){
+    var r=rng(hash(SEMENTE));
+    for(var t=0;t<20000;t++){
+      var e=NOMES.slice();
+      for(var i=e.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var x=e[i];e[i]=e[j];e[j]=x}
+      var ok=NOMES.every(function(n,k){return e[k]!==n&&!casal(n,e[k])});
+      if(ok){var m={};NOMES.forEach(function(n,k){m[n]=e[k]});return m}
+    }
+    return null;
+  }
+  function ver(id){["s1","s2","s3"].forEach(function(s){$(s).classList.toggle("hide",s!==id)});window.scrollTo(0,0)}
+
+  var sel=$("nome");
+  var o0=document.createElement("option");o0.value="";o0.textContent="Escolha seu nome";sel.appendChild(o0);
+  NOMES.slice().sort(function(a,b){return a.localeCompare(b,"pt-BR")}).forEach(function(n){
+    var o=document.createElement("option");o.value=n;o.textContent=n;sel.appendChild(o)});
+
+  $("go").onclick=function(){
+    var n=sel.value,e=$("email").value.trim();
+    $("err").textContent="";
+    if(!n){$("err").textContent="Escolha o seu nome.";return}
+    if(!re.test(e)){$("err").textContent="Digite o seu e-mail.";return}
+    if($("email2").value.trim().toLowerCase()!==e.toLowerCase()){$("err").textContent="Os e-mails não são iguais. Confira e digite de novo.";return}
+    atual=n;$("quem").textContent=n;$("quemEmail").textContent=e;ver("s2");
+  };
+  $("nao").onclick=function(){ver("s1")};
+  $("sim").onclick=function(){
+    var m=sorteio();
+    if(!m){$("quem").textContent="Erro no sorteio";return}
+    sorteado=m[atual];
+    $("tirou").textContent=sorteado;
+    var info=[];if(VALOR)info.push("Valor máximo do presente: "+VALOR);if(DATA)info.push("Data da troca: "+DATA);
+    $("info").textContent=info.join(" · ");
+    var e="",a=document.createElement("a");
+    if(e){
+      var corpo="Olá, "+atual+"!\n\nNo amigo secreto da família, você tirou: "+sorteado+".\n"+(VALOR?"\nValor sugerido: "+VALOR:"")+(DATA?"\nData da troca: "+DATA:"")+"\n\nFeliz Natal! 🎅 Shhh, é segredo! 🤫";
+      a.href="mailto:"+encodeURIComponent(e)+"?subject="+encodeURIComponent("Meu amigo secreto de Natal 🎄")+"&body="+encodeURIComponent(corpo);
+      a.classList.remove("hide");
+    }else{a.classList.add("hide")}
+    ver("s3");
+  };
+  $("fim").onclick=function(){
+    atual="";sorteado="";$("tirou").textContent="";$("email").value="";$("email2").value="";sel.value="";ver("s1");
+  };
+
+  if(!window.matchMedia||!matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var sn=document.createElement("div");sn.className="snow";sn.setAttribute("aria-hidden","true");
+    for(var k=0;k<22;k++){var f=document.createElement("span");f.textContent="❄";
+      f.style.left=(Math.random()*100)+"%";f.style.fontSize=(10+Math.random()*14)+"px";
+      f.style.animationDuration=(8+Math.random()*10)+"s";f.style.animationDelay=(-Math.random()*14)+"s";sn.appendChild(f)}
+    document.body.appendChild(sn);
+  }
+  $("entrar").onclick=function(){var i=$("intro");i.classList.add("sai");setTimeout(function(){i.remove()},850)};
+})();
+</script>
+</body>
+</html>
