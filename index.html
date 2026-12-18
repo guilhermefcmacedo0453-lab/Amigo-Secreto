@@ -5,41 +5,62 @@
 <title>Amigo Secreto da Família</title>
 <meta name="claude:search" content="Amigo secreto de Natal da família com um link único: cada pessoa escolhe o próprio nome, informa o e-mail e vê quem tirou, sem que os outros vejam. Parecido com amigo oculto ou secret santa online. Tema natalino, funciona no celular.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7efe3;--card:#fffdf8;--text:#2a2320;--muted:#7a6d66;--accent:#b3261e;--accent-t:#fff;--line:#eadfd5;--green:#1f6b45;--snow:#a9cbe8;color-scheme:light;
+:root{--pine:#0d2620;--pine2:#1d4a3c;--cream:#fff6e5;--ink:#2b1f1a;--red:#c8312b;--red2:#9f2420;--gold:#f2c14e;--line:#e6d6b8;--mist:#cfe3d8;color-scheme:dark;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10201a;--card:#1b3025;--text:#f3ebe5;--muted:#a9b8ae;--accent:#e5584d;--line:#2d4a3a;--green:#7fd9a1;--snow:#fff;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#10201a;--card:#1b3025;--text:#f3ebe5;--muted:#a9b8ae;--accent:#e5584d;--line:#2d4a3a;--green:#7fd9a1;--snow:#fff;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
-main{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:20px 16px 40px}
-.lights{height:14px;margin:0 -16px 10px;background:radial-gradient(circle at 10px 7px,#e53935 4px,transparent 5px) 0 0/40px 14px repeat-x,radial-gradient(circle at 20px 7px,#fdd835 4px,transparent 5px) 0 0/40px 14px repeat-x,radial-gradient(circle at 30px 7px,#43a047 4px,transparent 5px) 0 0/40px 14px repeat-x;animation:blink 2s ease-in-out infinite alternate}
-@keyframes blink{from{opacity:.5}to{opacity:1}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;
+background:radial-gradient(120% 70% at 50% 0%,var(--pine2),var(--pine) 70%) fixed}
+main{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:18px 16px 48px}
+.lights{height:16px;margin:0 -16px 14px;background:radial-gradient(circle at 10px 8px,#e53935 4px,transparent 5px) 0 0/40px 16px repeat-x,radial-gradient(circle at 20px 8px,#fdd835 4px,transparent 5px) 0 0/40px 16px repeat-x,radial-gradient(circle at 30px 8px,#43a047 4px,transparent 5px) 0 0/40px 16px repeat-x;animation:blink 1.8s ease-in-out infinite alternate}
+@keyframes blink{from{opacity:.55}to{opacity:1}}
+h1{font-family:"Mountains of Christmas",Georgia,serif;font-size:2.5rem;line-height:1.05;margin:6px 0 10px;text-align:center;color:var(--cream);text-shadow:0 2px 0 var(--red2),0 0 24px rgba(242,193,78,.35)}
+p.sub{color:var(--mist);text-align:center;margin:0 0 20px}p.sub b{color:var(--gold)}
+.card{background:var(--cream);color:var(--ink);border-radius:18px;border-top:6px solid var(--gold);padding:20px 18px 18px;margin-bottom:16px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+h2{font-family:"Mountains of Christmas",Georgia,serif;font-size:1.7rem;margin:0 0 10px;color:var(--red)}
+label{display:block;font-size:.9rem;font-weight:800;margin:14px 0 5px}
+select,input{width:100%;padding:13px;font:inherit;font-size:1rem;color:var(--ink);background:#fffdf7;border:2px solid var(--line);border-radius:12px}
+select:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button{font:inherit;font-weight:800;cursor:pointer;width:100%;margin-top:16px;padding:14px 16px;border:0;border-radius:12px;color:#fff;background:linear-gradient(var(--red),var(--red2));box-shadow:0 4px 0 #6d1714;transition:transform .12s,box-shadow .12s}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 #6d1714}
+button.ghost{background:transparent;color:var(--red2);border:2px solid var(--line);box-shadow:none}
+.err{color:var(--red2);font-weight:800;font-size:.9rem;min-height:1.3em;margin-top:8px}
+.mid{text-align:center;margin:8px 0}
+.big{font-family:"Mountains of Christmas",Georgia,serif;font-size:2.4rem;line-height:1.1;text-align:center;color:var(--red);margin:12px 0;padding:22px 12px;border:3px dashed var(--gold);border-radius:16px;background:#fffbf0;overflow-wrap:anywhere;animation:pop .8s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{from{transform:scale(.4) rotate(-6deg);opacity:0}to{transform:none;opacity:1}}
 .snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
-.snow span{position:absolute;top:-30px;color:var(--snow);opacity:.85;animation:fall linear infinite}
+.snow span{position:absolute;top:-30px;color:#fff;opacity:.8;animation:fall linear infinite}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.lights{animation:none}}
-h1{font-size:1.6rem;margin:8px 0 4px;text-align:center;color:var(--accent)}
-p.sub{color:var(--muted);margin:0 0 18px;text-align:center}
-.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:14px;padding:18px;margin-bottom:16px}
-h2{font-size:1.05rem;margin:0 0 12px;color:var(--green)}
-label{display:block;font-size:.85rem;color:var(--muted);margin:12px 0 4px}
-select,input{width:100%;padding:12px;font-size:1rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}
-select:focus,input:focus{outline:2px solid var(--accent);outline-offset:1px}
-button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:12px 16px;background:var(--accent);color:var(--accent-t);font-weight:600;width:100%;margin-top:14px}
-button.ghost{background:transparent;color:var(--muted);border:1px solid var(--line);font-weight:500}
-a.btn{display:block;text-align:center;text-decoration:none;background:var(--green);color:#fff;padding:12px 16px;border-radius:10px;font-weight:600;margin-top:14px}
-.err{color:var(--accent);font-size:.9rem;min-height:1.2em;margin-top:8px}
-.big{font-size:2rem;font-weight:800;text-align:center;color:var(--accent);margin:8px 0;overflow-wrap:anywhere}
-.mid{text-align:center;color:var(--muted);margin:0}
 .hide{display:none}
+#intro{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden;
+background:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(2px 2px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 60%,#fff,transparent),radial-gradient(2px 2px at 85% 55%,#fff,transparent),radial-gradient(1.5px 1.5px at 10% 80%,#fff,transparent),linear-gradient(#07151a,#0d2620 60%,#1d4a3c);transition:opacity .8s,transform .8s}
+#intro.sai{opacity:0;transform:scale(1.15);pointer-events:none}
+.voo{position:absolute;top:18%;left:0;font-size:3.4rem;white-space:nowrap;animation:voar 4s ease-in-out forwards}
+@keyframes voar{0%{transform:translate(-120%,60px) rotate(-8deg)}50%{transform:translate(45vw,-30px) rotate(0)}100%{transform:translate(125vw,40px) rotate(6deg)}}
+.ho{opacity:0;animation:surgir 1s 3.2s ease-out forwards}
+@keyframes surgir{from{opacity:0;transform:translateY(30px) scale(.8)}to{opacity:1;transform:none}}
+.santa{font-size:6.5rem;line-height:1;animation:balanca 1.4s 3.6s ease-in-out infinite alternate}
+@keyframes balanca{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.ho h2{font-size:3.2rem;color:var(--cream);margin:6px 0;text-shadow:0 3px 0 var(--red2),0 0 30px rgba(242,193,78,.5)}
+.ho p{color:var(--mist);margin:0 auto 6px;max-width:300px}
+@media(prefers-reduced-motion:reduce){.voo{display:none}.ho{animation:none;opacity:1}.santa,.lights,.big{animation:none}}
 </style>
 </head>
 <body>
+<div id="intro" role="dialog" aria-label="Abertura do amigo secreto">
+  <div class="voo" aria-hidden="true">🦌🦌🛷🎅</div>
+  <div class="ho">
+    <div class="santa" aria-hidden="true">🎅</div>
+    <h2>Ho! Ho! Ho!</h2>
+    <p>Chegou a hora do amigo secreto da família</p>
+    <button id="entrar">Descobrir meu amigo secreto 🎁</button>
+  </div>
+</div>
 <main>
 <div class="lights" aria-hidden="true"></div>
-<h1>🎄 Amigo Secreto da Família 🎅</h1>
+<h1>Amigo Secreto da Família</h1>
 <p class="sub">Escolha o seu nome e descubra quem você tirou. Para ver de novo depois, entre com o mesmo nome e e-mail.<br><b>Valor máximo do presente: R$ 20.</b></p>
 
 <section id="s1" class="card">
@@ -79,7 +100,7 @@ a.btn{display:block;text-align:center;text-decoration:none;background:var(--gree
   var NOMES=["Guilherme Fernandes","Rosângela Fernandes","Fábio Macedo","Romilda Cerqueira","Vania Fernandes","Juracy Filho","Iago Cerqueira","Rute Melo","Pietro Cerqueira","Isabella Cerqueira","Davi Cerqueira","Katiely Cerqueira","Maurício"];
   var CASAIS=[]; // ex.: [["Nome A","Nome B"]] (quem não pode tirar um ao outro)
   var VALOR="R$ 20", DATA="";
-  var SEMENTE="familia-natal-k7q2x9m4";
+  var SEMENTE="familia-natal-843b9d548b";
   // ----------------------
   var $=function(id){return document.getElementById(id)};
   var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -140,6 +161,7 @@ a.btn{display:block;text-align:center;text-decoration:none;background:var(--gree
       f.style.animationDuration=(8+Math.random()*10)+"s";f.style.animationDelay=(-Math.random()*14)+"s";sn.appendChild(f)}
     document.body.appendChild(sn);
   }
+  $("entrar").onclick=function(){var i=$("intro");i.classList.add("sai");setTimeout(function(){i.remove()},850)};
 })();
 </script>
 </body>
